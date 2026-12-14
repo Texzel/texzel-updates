@@ -2,7 +2,14 @@
 
 `texzel-release` builds and signs the update repository that Texzel programs check before they install an update. It is for the person who publishes releases, and for anyone who runs their own Texzel and wants their own signed feed.
 
-Texzel has a recorder, a phone app, a desktop tray, a server and a GPU box stack. Each one used to trust whatever sat on its own release page. This tool writes one signed list of every release in the format of The Update Framework (TUF), so a client can prove that a file came from the project, that it is the newest list, and that nobody held back a fix.
+Texzel has a recorder, a phone app, a desktop tray, a server and a model stack. Each one used to trust whatever sat on its own release page. This tool writes one signed list of every release in the format of The Update Framework (TUF), so a client can prove that a file came from the project, that it is the newest list, and that nobody held back a fix.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/signing-dark.png">
+    <img src="docs/img/signing-light.png" alt="The four TUF roles (root, targets, snapshot, timestamp) with their keys and lifetimes, and the five checks an install makes in order. An install refuses a root with one of two signatures, a targets version that went back, a flipped bit in a file and an expired list." width="90%">
+  </picture>
+</p>
 
 ## Highlights
 
@@ -328,9 +335,9 @@ Texzel is a recorder, an app, a tray program, a server and a speech stack on a G
 | texzel-updates (this one) | Makes and signs the repository |
 | [texzel-updater](https://github.com/Texzel/texzel-updater) | The signed repository that this tool writes for Texzel itself |
 | [texzel-ext](https://github.com/Texzel/texzel-ext) | The extension SDK. Reads the extension keys and the revocation list from it |
-| [texzel](https://github.com/Texzel/texzel) (server) | Mirrors it and installs server updates after checking it (coming soon) |
-| [texzel-tray](https://github.com/Texzel/texzel-tray), [texzel-app](https://github.com/Texzel/texzel-app) | Check releases against it (coming soon) |
-| [texzel-ms](https://github.com/Texzel/texzel-ms) | The speech stack. Its `stack update` will check the signed commit (coming soon) |
+| texzel (server) | Mirrors it and installs server updates after checking it (coming soon) |
+| texzel-tray, texzel-app | Check releases against it (coming soon) |
+| [texzel-ms](https://github.com/Texzel/texzel-ms) | The speech stack. Its `stack update` checks the signed commit of a release |
 
 ## Development
 
