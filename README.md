@@ -191,4 +191,4 @@ Versions follow SemVer and the `v*` tag. A change to the folder layout or to the
 
 Apache License 2.0. See `LICENSE`, `NOTICE` and `CREDITS.md`. Built on python-tuf, securesystemslib and pyrage. The name Texzel and its logo are not open licensed (see `TRADEMARKS.md`).
 
-Contributions are welcome. Read `CONTRIBUTING.md` first. Each contributor signs `CLA.md` once.
+Contributions are welcome. Read `CONTRIBUTING.md` first.
